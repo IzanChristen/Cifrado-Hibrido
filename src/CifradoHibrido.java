@@ -1,6 +1,3 @@
-// Código traducido al castellano y con comentarios y mensajes en pantalla también en castellano
-// Mantiene exactamente la misma funcionalidad que tu versión original.
-
 import javax.crypto.Cipher;
 import javax.crypto.KeyGenerator;
 import javax.crypto.SecretKey;
